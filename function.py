@@ -6,6 +6,7 @@ def mul(a, b):
     return a*b
 
 
+
 cul = input("Enter your choice: ")
 if cul in "+,-,*,/":
     num1 = int(int(input("Enter a number: ")))
